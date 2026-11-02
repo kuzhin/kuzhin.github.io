@@ -1,108 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Портфолио разработчика Kuzhin">
-    <title>Kuzhin | Портфолио</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Можно добавить иконки (например, Font Awesome или Google Fonts позже) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f0">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Ильдар Кужин — Python Engineer и Data Scientist. Машинное обучение, обработка сигналов, инженерная автоматизация и аналитика данных. Проекты и результаты.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Ильдар Кужин — портфолио">
+  <meta property="og:title" content="Ильдар Кужин — Python Engineer / Data Scientist">
+  <meta property="og:description" content="От сложных данных — к работающим инженерным решениям. ML, DSP, Python и автоматизация.">
+  <meta property="og:url" content="https://kuzhin.github.io/">
+  <meta property="og:image" content="https://kuzhin.github.io/assets/og-cover.png">
+  <link rel="canonical" href="https://kuzhin.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <title>Ильдар Кужин — Python Engineer / Data Scientist</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="progress-bar" id="progress-bar" aria-hidden="true"></div>
 
-    <!-- Шапка с навигацией -->
-    <header class="header">
-        <div class="container">
-            <a href="#" class="logo">Кужин Ильдар</a>
-            <nav class="nav">
-                <ul>
-                    <li><a href="#about">Обо мне</a></li>
-                    <li><a href="#skills">Навыки</a></li>
-                    <li><a href="#projects">Проекты</a></li>
-                    <li><a href="#contact">Контакты</a></li>
-                </ul>
-            </nav>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ильдар Кужин, наверх"><span class="brand-mark">IK<span class="brand-dot">.</span></span><span class="brand-name">Ильдар Кужин</span></a>
+      <nav class="main-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#work">Проекты</a><a href="#experience">Опыт</a><a href="#expertise">Компетенции</a><a href="#contact">Контакты</a>
+      </nav>
+      <a class="header-cta" href="https://t.me/kuzhin_if" target="_blank" rel="noopener noreferrer">Написать мне <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PYTHON ENGINEER <span class="eyebrow-div">/</span> DATA SCIENTIST</div>
+        <h1 id="hero-title">От сложных<br>данных — к <em>работающим</em> решениям<span class="title-stop">.</span></h1>
+        <p class="hero-description">Проектирую и разрабатываю решения на пересечении Python, машинного обучения и инженерных данных. От цифровой обработки сигналов до автоматизации сложных процессов.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Смотреть проекты <span aria-hidden="true">↗</span></a>
+          <a class="button button-text" href="https://github.com/kuzhin" target="_blank" rel="noopener noreferrer">Мой GitHub <span aria-hidden="true">↗</span></a>
         </div>
-    </header>
+        <div class="hero-details"><span><span class="status-dot"></span> Открыт к профессиональным предложениям</span><span class="hero-detail-separator">/</span><span>Уфа · удалённо / гибрид</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Иллюстрация обработки сигнала">
+        <div class="hero-card-top"><span><span class="mini-dot"></span> THE SIGNAL LAB</span><span class="mono dim">FIG. 01 / SYNTHETIC</span></div>
+        <div class="hero-graph-block"><div class="hero-graph-title"><span>01 / INPUT</span><span>RAW SIGNAL</span></div><canvas id="hero-noisy" class="hero-canvas" role="img" aria-label="Анимированный синтетический сигнал с шумом"></canvas></div>
+        <div class="hero-graph-divider"></div>
+        <div class="hero-graph-block"><div class="hero-graph-title"><span>02 / OUTPUT</span><span>CLEAN SIGNAL</span></div><canvas id="hero-clean" class="hero-canvas" role="img" aria-label="Анимированный сглаженный синтетический сигнал"></canvas></div>
+        <div class="hero-card-footer"><span><span class="signal-pulse"></span> SIGNAL PROCESSING</span><span>FFT · FILTERING · PYTHON</span></div>
+        <p class="hero-visual-caption">Визуализация на синтетических данных</p>
+      </div>
+      <div class="hero-bottom-note mono" aria-hidden="true">01 / INTRODUCTION</div>
+    </section>
 
-    <main>
-        <!-- Секция "Герой" (Главный экран) -->
-        <section id="about" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1>Привет, я <span class="highlight">Ильдар Кужин</span></h1>
-                    <p class="subtitle">Backend разработчик / Data Scientist</p>
-                    <p class="description">Пишу чистый код. Учусь, осваиваю новые технологии.</p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">Мои проекты</a>
-                        <a href="#contact" class="btn btn-secondary">Связаться</a>
-                    </div>
-                </div>
-                <!-- Место для твоего фото или аватара -->
-                <div class="hero-image">
-                    <div class="avatar-placeholder">👨‍💻</div> 
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция Навыки -->
-        <section id="skills" class="section">
-            <div class="container">
-                <h2>Мои навыки</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">🛠 Python</div>
-                    <div class="skill-card">🛠 SQL</div>
-                    <div class="skill-card">🛠 ML</div>
-                    <div class="skill-card">🛠 LLM</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция Проекты -->
-        <section id="projects" class="section bg-alt">
-            <div class="container">
-                <h2>Избранные проекты</h2>
-                <div class="projects-grid">
-                    <!-- Карточка проекта 1 -->
-                    <article class="project-card">
-                        <h3>Статистический арбитраж</h3>
-                        <p>Использование методов мат.статистики для нахождения неэффективности в парах криптовалют.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/kuzhin/Statistical-Arbitrage_ARIMA_Cointegration_ML" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </article>
-                    <!-- Карточка проекта 2 -->
-                    <article class="project-card">
-                        <h3>Обработка изометрических чертежей</h3>
-                        <p>Вычисление длины трассы трубопровода.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/kuzhin/Isometric-size-calculation" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Секция Контакты -->
-        <section id="contact" class="section">
-            <div class="container text-center">
-                <h2>Давайте работать вместе</h2>
-                <p>Открыт для предложений и интересных проектов.</p>
-                <div class="contact-links">
-                    <a href="mailto:kuzhinup@gmail.com" class="btn btn-primary">Написать на Email</a>
-                    <a href="https://github.com/kuzhin" target="_blank" class="btn btn-secondary">GitHub</a>
-                    <a href="https://t.me/rainbow_maker" target="_blank" class="btn btn-secondary">Telegram</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Подвал -->
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Kuzhin. Все права защищены.</p>
+    <section class="impact-section" aria-labelledby="impact-title">
+      <div class="container">
+        <div class="section-kicker impact-kicker"><span>ЦИФРЫ ВМЕСТО ОБЕЩАНИЙ</span><span class="mono">SELECTED IMPACT / 2024—2026</span></div>
+        <h2 class="visually-hidden" id="impact-title">Результаты работы</h2>
+        <div class="impact-grid">
+          <div class="impact-item"><div class="impact-number">−15<span>%</span></div><p>Ошибка MAE<br>прогнозных ML-моделей</p><span class="impact-index">01</span></div>
+          <div class="impact-item"><div class="impact-number">45<span class="number-arrow">→</span>8</div><p>Минут на выполнение<br>SQL-отчёта после оптимизации</p><span class="impact-index">02</span></div>
+          <div class="impact-item"><div class="impact-number">+40<span>%</span></div><p>Улучшение поиска<br>целевых точек в сигналах</p><span class="impact-index">03</span></div>
         </div>
-    </footer>
+        <p class="impact-footnote">Результаты из профессионального опыта; методики и исходные данные не публикуются.</p>
+      </div>
+    </section>
 
+    <section class="work-section section-pad container" id="work" aria-labelledby="work-title">
+      <div class="section-header"><div><p class="section-label"><span>02</span> / ИЗБРАННЫЕ ПРОЕКТЫ</p><h2 id="work-title">Показываю <em>как это работает.</em></h2></div><p class="section-intro">Проекты, в которых есть не только код, но и интересная задача, метод и проверяемый результат.</p></div>
+
+      <article class="case-study pdf-case" aria-labelledby="pdf-title">
+        <div class="case-info">
+          <div class="case-topline"><span class="project-number">01 / FEATURED CASE</span><span class="project-type">PDF · GEOMETRY · AUTOMATION</span></div>
+          <div class="case-heading"><div class="case-icon" aria-hidden="true">↗</div><h3 id="pdf-title">Из чертежа —<br>в <em>структурированные</em> данные.</h3></div>
+          <p>Прототип анализа векторных PDF-изометрий трубопроводов: извлечение размеров и их координат, определение вложенности и выбор значений для расчёта длины трассы.</p>
+          <div class="case-steps" aria-label="Этапы обработки"><div><span>01</span> Извлечение геометрии и подписей</div><div><span>02</span> Анализ связей и вложенности размеров</div><div><span>03</span> Выделение выбранных размеров в PDF</div></div>
+          <div class="tag-row"><span>Python</span><span>PyMuPDF</span><span>Vector PDF</span><span>Geometry</span></div>
+          <a class="case-link" href="https://github.com/kuzhin/Isometric-size-calculation" target="_blank" rel="noopener noreferrer">Исходный код проекта <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="comparison-side">
+          <div class="comparison-header"><div><span class="comparison-label">INTERACTIVE / BEFORE ↔ AFTER</span><strong>SW_1012 · лист 10</strong></div><span class="comparison-counter">FIG. 02</span></div>
+          <div class="comparison-viewport" id="comparison" style="--reveal: 50%">
+            <img src="assets/isometry-before.webp" alt="Исходная изометрическая схема трубопровода без выделения размеров" width="890" height="1280" loading="lazy">
+            <img class="comparison-after" src="assets/isometry-after.webp" alt="Та же схема с красными рамками вокруг выделенных размеров" width="890" height="1280" loading="lazy">
+            <div class="comparison-line" aria-hidden="true"><span class="comparison-handle">‹ ›</span></div>
+            <span class="comparison-overlay-label left">ИСХОДНИК</span><span class="comparison-overlay-label right">РАЗМЕТКА</span>
+          </div>
+          <label class="comparison-control" for="comparison-slider"><span>До</span><input id="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Доля выделенного чертежа: до и после обработки"><span>После</span></label>
+          <div class="comparison-links"><button class="inline-link" id="zoom-pdf" type="button">Увеличить пример <span aria-hidden="true">↗</span></button><a href="assets/isometry-before.pdf" target="_blank" rel="noopener noreferrer">Исходный PDF ↗</a><a href="assets/isometry-after.pdf" target="_blank" rel="noopener noreferrer">Размеченный PDF ↗</a></div>
+        </div>
+      </article>
+
+      <article class="dsp-case" aria-labelledby="dsp-title">
+        <div class="dsp-copy"><div class="case-topline"><span class="project-number">02 / ENGINEERING PRACTICE</span><span class="dsp-status"><span class="status-dot"></span> INTERACTIVE DEMO</span></div><p class="dsp-overline">DIGITAL SIGNAL PROCESSING</p><h3 id="dsp-title">Найти полезный<br>сигнал <em>среди шума.</em></h3><p>В работе с геофизическими данными использовал частотный анализ, преобразования Фурье и полосовые фильтры, чтобы улучшать качество сигналов для дальнейшей обработки и моделирования.</p><div class="dsp-methods"><span>STFT / FFT</span><span>Band-pass filtering</span><span>NumPy</span></div><div class="dsp-demo-disclaimer">Визуализация ниже — синтетический пример сглаживания, не реальный производственный сигнал и не воспроизведение STFT-пайплайна.</div></div>
+        <div class="dsp-visual" id="dsp-visual"><div class="dsp-visual-top"><span>LAB NOTE — 002</span><button class="signal-pause" id="signal-pause" type="button" aria-pressed="false" aria-label="Остановить анимацию сигнала"><span class="pause-icon" aria-hidden="true">Ⅱ</span><span class="pause-label">Пауза</span></button></div><div class="signal-stage"><div class="signal-caption"><span><span class="legend-dot coral"></span> RAW / NOISY</span><span>AMPLITUDE / a.u.</span></div><canvas class="signal-canvas" id="signal-raw" role="img" aria-label="Анимированная осциллограмма синтетического шумного сигнала"></canvas></div><div class="signal-stage"><div class="signal-caption"><span><span class="legend-dot mint"></span> SMOOTHED / OUTPUT</span><span>AMPLITUDE / a.u.</span></div><canvas class="signal-canvas" id="signal-filtered" role="img" aria-label="Анимированная осциллограмма сглаженного синтетического сигнала"></canvas></div><div class="signal-timeline"><span>t = 0</span><span class="signal-tickline"></span><span>t →</span></div></div>
+      </article>
+
+      <div class="secondary-projects">
+        <article class="small-project" aria-labelledby="arb-title"><div class="small-project-top"><span>03 / RESEARCH PROJECT</span><span aria-hidden="true">↗</span></div><div class="arbitrage-art" aria-hidden="true"><div class="art-grid"></div><svg viewBox="0 0 460 154" preserveAspectRatio="none"><path d="M0 105 C35 96 45 121 85 87 S145 101 180 68 S225 101 267 65 S325 86 366 42 S405 63 460 24" fill="none" stroke="#B9694F" stroke-width="3"/><path d="M0 117 C35 120 55 92 85 113 S145 80 180 106 S230 71 265 96 S316 70 368 75 S414 32 460 60" fill="none" stroke="#658A83" stroke-width="3"/><circle cx="364" cy="42" r="5" fill="#B9694F"/><circle cx="366" cy="75" r="5" fill="#658A83"/></svg><span class="arb-art-label">COINTEGRATION / TIME SERIES</span></div><h3 id="arb-title">Статистический арбитраж<br>и анализ временных рядов</h3><p>Исследовательский Python-проект: коинтеграция, ARIMA, анализ ценовых рядов и ML-подходы для поиска торговых закономерностей.</p><div class="small-project-bottom"><div class="tag-row"><span>Python</span><span>Time Series</span><span>ML</span></div><a href="https://github.com/kuzhin/Statistical-Arbitrage_ARIMA_Cointegration_ML" target="_blank" rel="noopener noreferrer" aria-label="Открыть код проекта статистического арбитража">GitHub ↗</a></div></article>
+        <article class="small-project" aria-labelledby="voice-title"><div class="small-project-top"><span>04 / AUTOMATION PROJECT</span><span aria-hidden="true">↗</span></div><div class="voice-art" aria-hidden="true"><div class="voice-icon"><svg viewBox="0 0 36 36" fill="none"><rect x="13" y="4" width="10" height="19" rx="5" stroke="currentColor" stroke-width="2"/><path d="M8 17c0 14 20 14 20 0M18 28v5m-7 0h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="voice-wave"> <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i> </div><span class="voice-out">«Аудио → текст»</span></div><h3 id="voice-title">Распознавание речи<br>в Telegram-боте</h3><p>Прототип голосового интерфейса: получение аудиосообщений, преобразование речи в текст с помощью Whisper и интеграция с Telegram.</p><div class="small-project-bottom"><div class="tag-row"><span>Python</span><span>Whisper</span><span>Telegram API</span></div><a href="https://github.com/kuzhin/Voise-to-Text" target="_blank" rel="noopener noreferrer" aria-label="Открыть код проекта распознавания речи">GitHub ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="experience-section section-pad" id="experience" aria-labelledby="experience-title"><div class="container"><div class="section-header experience-header"><div><p class="section-label"><span>03</span> / ПРОФЕССИОНАЛЬНЫЙ ОПЫТ</p><h2 id="experience-title">За пределами <em>pet-проектов.</em></h2></div><p class="section-intro">Опыт решения задач для реальных инженерных процессов и работы с производственными данными.</p></div>
+      <div class="experience-layout"><div class="experience-where"><span class="experience-index">01 / EXPERIENCE</span><h3>БашНИПИнефть</h3><p>Data Scientist</p><div class="experience-period">ИЮЛЬ 2024 — ЯНВАРЬ 2026</div><span class="experience-duration">1 год 7 месяцев</span></div><div class="experience-details"><div class="experience-row"><span>01 /</span><div><h4>Машинное обучение</h4><p>Ансамблевые модели XGBoost и CatBoost, подготовка данных, оптимизация гиперпараметров. Снижение MAE на 15% относительно предыдущего подхода.</p></div></div><div class="experience-row"><span>02 /</span><div><h4>Обработка сигналов</h4><p>Фильтрация и частотный анализ геофизических данных, работа с шумами и разметкой для последующего обучения моделей.</p></div></div><div class="experience-row"><span>03 /</span><div><h4>Инженерия данных и SQL</h4><p>Оптимизация запросов, оконные функции и CTE. Время формирования отчётов сокращено с 45 до 8 минут.</p></div></div><div class="experience-row"><span>04 /</span><div><h4>Инструменты и внутренние решения</h4><p>Прототипы поиска по корпоративной базе с локальной LLM, обработка PDF-чертежей, тестирование pytest, Git и Docker.</p></div></div></div></div>
+    </div></section>
+
+    <section class="expertise-section section-pad container" id="expertise" aria-labelledby="expertise-title"><div class="section-header"><div><p class="section-label"><span>04</span> / КОМПЕТЕНЦИИ</p><h2 id="expertise-title">Инструменты, которыми <em>решаю задачи.</em></h2></div><p class="section-intro">Не рейтинг навыков, а основные направления практической работы.</p></div><div class="expertise-grid"><div class="expertise-item"><div class="expertise-icon">01</div><h3>Python & Data</h3><p>Обработка, подготовка и исследование данных.</p><div class="skill-chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>REST API</span></div></div><div class="expertise-item"><div class="expertise-icon">02</div><h3>Machine Learning</h3><p>Моделирование, эксперименты и оценка качества.</p><div class="skill-chips"><span>scikit-learn</span><span>CatBoost</span><span>XGBoost</span><span>DSP</span></div></div><div class="expertise-item"><div class="expertise-icon">03</div><h3>Databases & SQL</h3><p>Сложные запросы и оптимизация производительности.</p><div class="skill-chips"><span>Oracle</span><span>MS SQL</span><span>CTE</span><span>Window functions</span></div></div><div class="expertise-item"><div class="expertise-icon">04</div><h3>Engineering Tools</h3><p>Разработка, тестирование и локальная автоматизация.</p><div class="skill-chips"><span>Git</span><span>Docker</span><span>pytest</span><span>Local LLM</span></div></div></div>
+      <div class="education-line"><div><span class="educ-label">ОБРАЗОВАНИЕ</span><strong>Математика и компьютерные науки</strong><span>УУНИТ · бакалавриат · 2025</span></div><div><span class="educ-label">ДОПОЛНИТЕЛЬНО</span><strong>Финалист «Я — профессионал»</strong><span>Английский · B2</span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-inner"><div><p class="section-label"><span>05</span> / КОНТАКТ</p><h2 id="contact-title">Есть сложная задача?<br><em>Обсудим решение.</em></h2><p>Открыт к предложениям о разработке на Python, ML, автоматизации и инженерии данных.</p><div class="contact-buttons"><a class="button button-primary" href="https://t.me/kuzhin_if" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a><a class="button button-outline" href="mailto:kuzhinup@gmail.com">Отправить email ↗</a></div></div><div class="contact-motif" aria-hidden="true"><div class="contact-ring a"></div><div class="contact-ring b"></div><div class="contact-ring c"></div><span>IK<span>.</span></span></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="footer-brand" href="#top">IK<span>.</span> <span>Ильдар Кужин</span></a><span>Сделано с вниманием к деталям. © <span id="year">2026</span></span><div class="footer-links"><a href="https://github.com/kuzhin" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://t.me/kuzhin_if" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="mailto:kuzhinup@gmail.com">Email ↗</a></div></div></footer>
+
+  <dialog class="image-dialog" id="pdf-dialog" aria-label="Увеличенный пример изометрического чертежа"><div class="dialog-top"><strong>Изометрия SW_1012 · разметка размеров</strong><button id="close-pdf-dialog" type="button" aria-label="Закрыть увеличенный пример">✕</button></div><img src="assets/isometry-after.webp" alt="Увеличенная изометрическая схема, размерные подписи выделены красными рамками" width="890" height="1280"><p>Демонстрационный пример. <a href="assets/isometry-after.pdf" target="_blank" rel="noopener noreferrer">Открыть оригинальный PDF ↗</a></p></dialog>
 </body>
 </html>
